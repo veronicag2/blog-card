@@ -1,0 +1,82 @@
+:root {
+    --yellow: hsl(47, 88%, 63%);
+    --white: hsl(0, 0%, 100%);
+    --gray-500: hsl(0, 0%, 42%);
+    --gray-950: hsl(0, 0%, 7%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background-color: var(--yellow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    background-color: var(--white);
+    max-width: 320px; 
+    padding: 1em;
+    border-radius: 16px;
+    border: 1px solid var(--gray-500);
+    display: flex;
+    flex-direction: column;
+    gap: 1em; 
+}
+
+main > img {
+    max-width: 100%;
+    border-radius: 8px; 
+}
+
+main > strong {
+  width: fit-content;
+   background-color: var(--yellow);
+   color: var(--gray-950);
+   padding: 8px 16px;
+   border-radius: 4px;
+}
+
+main > span {
+   color: var(--gray-950);
+}
+
+main > h1 {
+   font-size: 1.3rem;
+   color: var(--gray-950);
+}
+
+main > p {
+   color: var(--gray-500);
+   font-size: 0.9rem;
+}
+
+.author {
+   display: flex;
+   align-items: center;
+   gap: 1em;
+}
+
+.author > img {
+    width: 30px;
+}
+
+.figtree-500 {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.figtree-800 {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}    
